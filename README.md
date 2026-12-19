@@ -12,6 +12,11 @@ STEAM is a framework for **S**patial **T**rait **E**nrichment **A**nalysis with 
 
 Here, we provide the source code for the R-package. If you encounter any issues with the R-package, please report those here.
 
+## Related publications
+
+Spatial and sc/snRNA-seq trait enrichmment, published in Genome Biology: doi: https://doi.org/10.1186/s13059-026-04342-1 <br>
+Trajectory trait enrichment across pseudotime, pre-print doi: https://doi.org/10.64898/2026.12.16.774462
+
 ## Installation
 
 You can install the latest version of STEAM with:
