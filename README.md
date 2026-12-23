@@ -32,12 +32,17 @@ Once installed, load the package in R:
 library(STEAM)
 ```
 
-To install the latest stable STEAM R-package version:
+To install the latest stable base STEAM R-package version:
 
 ``` r
 devtools::install_github("kvastad/steamR@v0.1.1")
 ```
 
+To install the newest STEAM R-package version, including the trajectory trait enrichment analysis:
+
+``` r
+devtools::install_github("kvastad/steamR@v0.2.0")
+```
 
 ## Vignettes
 
